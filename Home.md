@@ -6,3 +6,4 @@ Welcome to the Starva wiki!
 * Schema
 * Sample State
 * Backend Routes
+* Frontend Routes
