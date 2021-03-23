@@ -36,12 +36,12 @@ Starva is a clone of Strava, which is a social media application catered towards
   * Each title links into that workout page
   * Can sort by date
 
-### 7. Profile (1/29/2021 - 2 Days)
+### 6. Profile (1/29/2021 - 2 Days)
 * User's Stats 
   * All-Time longest ride/run/swim, total distance, time, elevation, number of rides
   * Same stats listed about for the current year
 
-### 8. Production README.md (1/29/2021 - 1 Day)
+### 7. Production README.md (1/29/2021 - 1 Day)
 
 
 Bonus 1. Follows/ Followers (1/26/2021 - 2 Day)
